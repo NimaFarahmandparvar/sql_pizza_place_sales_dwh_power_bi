@@ -17,5 +17,16 @@
 <img width="1443" height="721" alt="data_integration" src="https://github.com/user-attachments/assets/f292dd31-5f24-4653-8792-e6eecd9ecdcd" />
 
 
+## **Visualization**
+
+
+### 1. Dashboard
+<img width="1307" height="733" alt="pizza_dashboard" src="https://github.com/user-attachments/assets/f1d74941-d691-487c-ad71-1b7d3a1f6e59" />
+
+
+### 2.Growth Trend
+<img width="1307" height="732" alt="pizza_trend" src="https://github.com/user-attachments/assets/e5b224f9-0b6e-441a-90bf-59b3ecca49d7" />
+
+
 ## **Appreciation**
 ### I would like to appreciate data engineer Mr. Baraa Khatib Salkini for his instructive videos on his youtube channel [DataWithBaraa](https://www.youtube.com/@DataWithBaraa), that made me able to learn SQL Server and Power BI and do a practical project in only two months.
