@@ -14,7 +14,8 @@
 
 
 ### 2. Data Integration
-<img width="1443" height="721" alt="data_integration" src="https://github.com/user-attachments/assets/f292dd31-5f24-4653-8792-e6eecd9ecdcd" />
+<img width="1602" height="801" alt="Screenshot 2026-11-17 114526" src="https://github.com/user-attachments/assets/ce309f19-8199-48ea-bf4e-4256f78fd722" />
+
 
 
 ## **Visualization**
