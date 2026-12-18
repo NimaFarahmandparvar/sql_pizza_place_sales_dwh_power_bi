@@ -6,15 +6,15 @@
 
 ## **Documents**
 ### 1. Data Architecture
-<img width="1347" height="777" alt="data_architecture" src="https://github.com/user-attachments/assets/39a056bc-597b-43b5-a7fd-e1aba703e3eb" />
+<img width="1280" height="640" alt="data_architecture" src="https://github.com/user-attachments/assets/39a056bc-597b-43b5-a7fd-e1aba703e3eb" />
 
 
 ### 2. Data Lineage
-<img width="1355" height="766" alt="data_lineage" src="https://github.com/user-attachments/assets/3ccecea3-08fa-4991-8ae4-5a1d0ebb0cde" />
+<img width="1280" height="640" alt="data_lineage" src="https://github.com/user-attachments/assets/3ccecea3-08fa-4991-8ae4-5a1d0ebb0cde" />
 
 
 ### 2. Data Integration
-<img width="1602" height="801" alt="Screenshot 2026-11-17 114526" src="https://github.com/user-attachments/assets/ce309f19-8199-48ea-bf4e-4256f78fd722" />
+<img width="1280" height="640" alt="Screenshot 2026-11-17 114526" src="https://github.com/user-attachments/assets/ce309f19-8199-48ea-bf4e-4256f78fd722" />
 
 
 
@@ -22,11 +22,11 @@
 
 
 ### 1. Dashboard
-<img width="1307" height="733" alt="pizza_dashboard" src="https://github.com/user-attachments/assets/f1d74941-d691-487c-ad71-1b7d3a1f6e59" />
+<img width="1280" height="640" alt="pizza_dashboard" src="https://github.com/user-attachments/assets/3fb1d6ac-10fb-48fb-89db-b294532da213" />
 
 
 ### 2.Growth Trend
-<img width="1307" height="732" alt="pizza_trend" src="https://github.com/user-attachments/assets/e5b224f9-0b6e-441a-90bf-59b3ecca49d7" />
+<img width="1280" height="640" alt="pizza_growth_trend" src="https://github.com/user-attachments/assets/858f1070-22e8-49ce-ba0b-227e00ab27fd" />
 
 
 ## **Appreciation**
