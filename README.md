@@ -22,11 +22,11 @@
 
 
 ### 1. Dashboard
-<img width="1280" height="640" alt="pizza_dashboard" src="https://github.com/user-attachments/assets/3fb1d6ac-10fb-48fb-89db-b294532da213" />
+<img width="872" height="742" alt="pizza_dashboard" src="https://github.com/user-attachments/assets/02e5f960-03ac-492a-965f-1407ba5b0549" />
 
 
 ### 2.Growth Trend
-<img width="1280" height="640" alt="pizza_growth_trend" src="https://github.com/user-attachments/assets/858f1070-22e8-49ce-ba0b-227e00ab27fd" />
+<img width="1280" height="640" alt="pizza_growth_trend" src="https://github.com/user-attachments/assets/b3a8648c-454d-492e-abe5-da50d0a470c8" />
 
 
 ## **Appreciation**
