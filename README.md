@@ -26,7 +26,7 @@
 
 
 ### 2.Growth Trend
-<img width="1280" height="640" alt="pizza_growth_trend" src="https://github.com/user-attachments/assets/b3a8648c-454d-492e-abe5-da50d0a470c8" />
+<img width="1280" height="870" alt="Screenshot 2026-12-24 150626" src="https://github.com/user-attachments/assets/f772374d-8bef-45e5-938f-d56b22443c72" />
 
 
 ## **Appreciation**
