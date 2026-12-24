@@ -22,7 +22,7 @@
 
 
 ### 1. Dashboard
-<img width="872" height="742" alt="pizza_dashboard" src="https://github.com/user-attachments/assets/02e5f960-03ac-492a-965f-1407ba5b0549" />
+<img width="872" height="742" alt="Screenshot 2026-12-24 130710" src="https://github.com/user-attachments/assets/573bd6d9-3eda-4450-8b52-9908ecff1ce8" />
 
 
 ### 2.Growth Trend
