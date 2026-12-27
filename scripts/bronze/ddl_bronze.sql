@@ -3,7 +3,7 @@
 DDL Script: Creating Bronze Tables
 =============================================================
 Script Purpose:
-	This scripts creates the tables of the bronze layer after
+	This script creates the tables of the bronze layer after
 	checking whether the same tables exist.
 =============================================================
 */
